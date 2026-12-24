@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8ee">
+  <meta name="description" content="Explore thoughtful digital tools for crop health, weather and farm planning with AgroSmart AI.">
+  <title>AgroSmart AI — Your Intelligent Farming Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="landing-body">
+  <header class="landing-header">
+    <a class="brand" href="/"><span class="brand-mark">✳</span><span class="brand-name">AgroSmart<span>AI</span></span></a>
+    <nav><a href="#tools">Farm tools</a><a href="#how">How it works</a><a href="/app?view=about">About</a></nav>
+    <div><a class="landing-login" href="/app?auth=login">Sign in</a><a class="button button-primary landing-cta" href="/app?auth=register">Join AgroSmart <span>→</span></a></div>
+  </header>
+  <main>
+    <section class="landing-hero">
+      <div class="landing-copy">
+        <div class="eyebrow"><span class="live-dot"></span>YOUR INTELLIGENT FARMING COMPANION</div>
+        <h1>Grow with good insight.<br><span>Grow with confidence.</span></h1>
+        <p>Every season brings new questions. Explore practical crop, plant-health and weather tools designed to help you make more informed farming decisions.</p>
+        <div class="landing-actions"><a class="button button-primary" href="/app?auth=register">Get started free <span>→</span></a><a class="landing-text-link" href="#tools">Explore farm tools ↓</a></div>
+        <div class="landing-trust"><span>✳</span>Practical guidance <i></i><span>🌱</span>Built for farmers</div>
+      </div>
+      <img class="landing-art" src="/static/farm-field.svg" alt="Sunny green fields with young crops growing in rows">
+    </section>
+    <section class="landing-tools" id="tools">
+      <div class="landing-section-head"><div class="eyebrow"><span class="live-dot"></span>TOOLS FOR YOUR FARM</div><h2>A helping hand, from soil to harvest.</h2><p>Clear starting points for the everyday questions that shape a growing season.</p></div>
+      <div class="landing-card-grid">
+        <article class="landing-card"><span class="shortcut-icon scan">⌕</span><h3>Check a crop leaf</h3><p>Review a plant photo for possible visible disease signs, with clear reminders to verify with a local expert.</p><a href="/app?auth=register">Explore plant health <span>→</span></a></article>
+        <article class="landing-card"><span class="shortcut-icon water">☀</span><h3>Plan around weather</h3><p>Look up current conditions and a seven-day rainfall outlook for a town or district.</p><a href="/app?auth=register">View weather tools <span>→</span></a></article>
+        <article class="landing-card"><span class="shortcut-icon leaf">♧</span><h3>Explore crop options</h3><p>Get crop suitability suggestions informed by the soil, season and climate information you provide.</p><a href="/app?auth=register">Get a crop guide <span>→</span></a></article>
+        <article class="landing-card"><span class="shortcut-icon water">✧</span><h3>Ask a farming question</h3><p>Use an agriculture-focused assistant for careful, educational guidance in English or Telugu.</p><a href="/app?auth=register">Meet your assistant <span>→</span></a></article>
+      </div>
+    </section>
+    <section class="landing-how" id="how">
+      <div><div class="eyebrow"><span class="live-dot"></span>HOW IT WORKS</div><h2>Your farm knowledge.<br>Your next step.</h2><p>Bring together your field readings, local weather and crop questions. Specialized AI agents help organize the information into useful starting points—while leaving important decisions in your hands.</p><a class="button button-dark" href="/app?auth=register">Create your farm account <span>→</span></a></div>
+      <div class="landing-steps"><div><span>01</span><article><strong>Share what you know</strong><p>Add a location, recent soil readings, a crop question or a leaf photo.</p></article></div><div><span>02</span><article><strong>Get thoughtful insights</strong><p>Connect with dedicated tools for crop options, plant health and local weather.</p></article></div><div><span>03</span><article><strong>Make an informed plan</strong><p>Save your history and use recommendations as a starting point for local advice.</p></article></div></div>
+    </section>
+  </main>
+  <footer class="landing-footer"><a class="brand" href="/"><span class="brand-mark">✳</span><span class="brand-name">AgroSmart<span>AI</span></span></a><span>Thoughtful farming starts with good information.</span><a href="/app?auth=register">Get started <span>→</span></a></footer>
+  <script>
+    if (new URLSearchParams(location.search).get("view") === "about") {
+      location.replace("/app?auth=login&view=about");
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "crop_recommendation": {
+    "location": "Warangal, Telangana",
+    "soil_type": "Loamy",
+    "season": "Monsoon / Kharif",
+    "season": "Monsoon / Kharif",
+    "soil_ph": 6.5,
+    "temperature_c": 28,
+    "humidity_percent": 60,
+    "rainfall_mm": 700
+  },
+  "irrigation_recommendation": {
+    "soil_moisture_percent": 35,
+    "forecast_rainfall_mm": 8
+  },
+  "chat": {
+    "message": "What soil details should I check before choosing a crop?",
+    "language": "en"
+  }
+}

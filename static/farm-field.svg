@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" role="img" aria-labelledby="title description">
+  <title id="title">A sunny green farm</title>
+  <desc id="description">Rolling fields, new seedlings and a bright sun under a clear sky.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e5f3fa"/>
+      <stop offset="1" stop-color="#fff6dc"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0" y2="1">
+      <stop stop-color="#9fc486"/>
+      <stop offset="1" stop-color="#447747"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#315b3b" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="760" height="570" rx="38" fill="url(#sky)"/>
+  <circle cx="570" cy="112" r="52" fill="#f3ce68"/>
+  <g fill="#fff" opacity=".8">
+    <rect x="101" y="126" width="121" height="22" rx="11"/>
+    <circle cx="137" cy="126" r="28"/>
+    <circle cx="177" cy="119" r="38"/>
+    <rect x="392" y="193" width="95" height="17" rx="9"/>
+    <circle cx="423" cy="190" r="23"/>
+    <circle cx="456" cy="186" r="28"/>
+  </g>
+  <path d="M0 347c114-103 206-97 311-20s219 53 449-71v314H0z" fill="#bfd6a1"/>
+  <path d="M0 407c139-99 256-76 378-13s231 56 382-19v195H0z" fill="url(#field)"/>
+  <g fill="none" stroke="#d7e7b6" stroke-width="4" opacity=".8">
+    <path d="M-20 447c148-74 295-75 427-9s251 74 386 20"/>
+    <path d="M-20 494c151-74 297-77 427-11s251 74 386 20"/>
+    <path d="M-20 541c151-74 297-77 427-11s251 74 386 20"/>
+  </g>
+  <g stroke="#376943" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M211 453v-86m0 51c-31-2-45-18-44-40 24 1 39 13 44 31m1-24c3-24 19-38 42-39-1 26-14 40-42 47"/>
+    <path d="M374 421v-105m0 63c-38-2-55-23-54-49 29 1 47 16 54 38m1-29c4-29 23-45 52-46-2 31-18 49-52 57"/>
+    <path d="M566 456v-83m0 50c-30-2-44-18-43-39 23 0 38 12 43 31m1-24c3-23 18-37 40-38-1 25-13 39-40 46"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="34" y="43" width="251" height="72" rx="17" fill="#fff" fill-opacity=".95"/>
+    <circle cx="72" cy="79" r="19" fill="#eaf3e7"/>
+    <path d="M71 91V68m0 11c-8 0-13-5-13-11 7 0 12 3 13 9m1-6c1-7 6-10 12-10 0 7-4 11-12 13" fill="none" stroke="#588450" stroke-width="3" stroke-linecap="round"/>
+    <text x="104" y="75" fill="#35543c" font-family="Arial,sans-serif" font-size="15" font-weight="700">Smarter, season by season</text>
+    <text x="104" y="96" fill="#849187" font-family="Arial,sans-serif" font-size="11">Insight for your growing journey</text>
+  </g>
+</svg>

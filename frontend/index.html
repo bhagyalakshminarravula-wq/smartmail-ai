@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8ee">
+  <meta name="description" content="AgroSmart AI — practical, intelligent support for everyday farming.">
+  <title>AgroSmart AI — Your Intelligent Farming Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="dashboard" aria-label="AgroSmart AI home">
+        <span class="brand-mark">✳</span>
+        <span class="brand-name">AgroSmart<span>AI</span></span>
+      </a>
+      <div class="nav-caption" data-i18n="workspace">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="dashboard"><span class="nav-icon">⌂</span><span data-i18n="dashboard">Dashboard</span></button>
+        <button class="nav-link" data-view="crop"><span class="nav-icon">♧</span><span data-i18n="cropGuide">Crop guide</span></button>
+        <button class="nav-link" data-view="disease"><span class="nav-icon">⌕</span><span data-i18n="diseaseScan">Disease scan</span></button>
+        <button class="nav-link" data-view="weather"><span class="nav-icon">☀</span><span data-i18n="weather">Weather</span></button>
+        <button class="nav-link" data-view="fertilizer"><span class="nav-icon">✿</span><span data-i18n="fertilizer">Fertilizer</span></button>
+        <button class="nav-link" data-view="irrigation"><span class="nav-icon">◉</span><span data-i18n="irrigation">Irrigation</span></button>
+        <button class="nav-link" data-view="history"><span class="nav-icon">▤</span><span data-i18n="history">My history</span></button>
+        <button class="nav-link" data-view="chat"><span class="nav-icon">✧</span><span data-i18n="askAssistant">Ask assistant</span></button>
+        <button class="nav-link" data-view="about"><span class="nav-icon">✳</span><span data-i18n="about">About</span></button>
+        <button class="nav-link" data-view="contact"><span class="nav-icon">✉</span><span data-i18n="contact">Contact</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="support-card">
+          <div class="support-icon">✦</div>
+          <strong data-i18n="fieldReady">Field-ready insights</strong>
+          <p data-i18n="supportCopy">Practical guidance, shaped around your farm.</p>
+        </div>
+        <button class="nav-link" id="feedback-nav"><span class="nav-icon">♡</span><span data-i18n="giveFeedback">Give feedback</span></button>
+        <button class="nav-link logout-link" id="logout-button"><span class="nav-icon">↪</span><span data-i18n="signOut">Sign out</span></button>
+        <div class="sidebar-foot">© 2026 AgroSmart AI</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb"><span data-i18n="yourFarm">Your farm</span><span class="crumb-dot">/</span><strong id="current-page">Dashboard</strong></div>
+        <div class="top-actions">
+          <button class="language-toggle" id="language-toggle" aria-label="Toggle language">తెలుగు <span>⌄</span></button>
+          <button class="icon-button notification-button" aria-label="Notifications">♧<i></i></button>
+          <button class="profile-button" id="profile-button" aria-label="Account profile"><span class="avatar" id="avatar">F</span><span class="profile-name" id="profile-name">Farmer</span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="view active" id="view-dashboard">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow"><span class="live-dot"></span><span data-i18n="farmOverview">FARM OVERVIEW</span></div>
+              <h1><span data-i18n="goodDay">A good day to grow,</span> <span class="welcome-name" id="welcome-name">farmer</span><span class="wave">✦</span></h1>
+              <p class="subtitle" data-i18n="welcomeSubtitle">Your farm's latest insights, all in one place.</p>
+            </div>
+            <div class="welcome-actions">
+              <button class="button button-primary" data-go="crop"><span>＋</span><span data-i18n="newAnalysis">New analysis</span></button>
+              <svg class="farm-illustration" viewBox="0 0 220 112" role="img" aria-label="Illustration of green fields and a growing plant">
+                <circle cx="174" cy="31" r="18" fill="#F5D46F"/>
+                <path d="M0 75Q42 43 82 72T164 66T220 61V112H0Z" fill="#C5DDAE"/>
+                <path d="M0 90Q48 62 99 87T220 77V112H0Z" fill="#80AC70"/>
+                <path d="M0 104Q56 77 110 101T220 91V112H0Z" fill="#4F8250"/>
+                <path d="M105 102V69" stroke="#315D3A" stroke-width="4" stroke-linecap="round"/>
+                <path d="M105 79Q79 77 78 61Q97 59 105 74M106 70Q108 51 129 47Q131 67 106 75" fill="#477A4A"/>
+                <path d="M30 103l9-15 9 15M51 99l7-12 7 12M162 97l8-14 8 14M185 94l6-11 7 11" fill="none" stroke="#D6E8B8" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="metric-grid">
+            <article class="metric-card"><div class="metric-top"><span class="metric-label" data-i18n="farmersNetwork">Farmers in network</span><span class="metric-icon green">♙</span></div><div class="metric-value" id="farmer-count">—</div><div class="metric-foot"><span class="metric-note" data-i18n="community">Growing community</span></div></article>
+            <article class="metric-card"><div class="metric-top"><span class="metric-label" data-i18n="cropChecks">Crop analyses</span><span class="metric-icon yellow">♧</span></div><div class="metric-value" id="crop-count">0</div><div class="metric-foot"><span class="metric-note" data-i18n="yourFarmData">Your farm records</span></div></article>
+            <article class="metric-card"><div class="metric-top"><span class="metric-label" data-i18n="healthChecks">Plant health checks</span><span class="metric-icon coral">⌕</span></div><div class="metric-value" id="disease-count">0</div><div class="metric-foot"><span class="metric-note" data-i18n="healthHistory">Images analyzed</span></div></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="panel weather-panel">
+              <div class="panel-heading"><div><div class="panel-kicker" data-i18n="localConditions">LOCAL CONDITIONS</div><h2 data-i18n="weatherToday">Weather today</h2></div><button class="text-button" data-go="weather" data-i18n="fullForecast">Full forecast ↗</button></div>
+              <div id="dashboard-weather" class="weather-empty"><span class="weather-sun">☀</span><div><strong data-i18n="weatherWaiting">Set your location to see local weather</strong><p data-i18n="weatherSource">Live conditions from Open-Meteo</p></div><button class="small-outline" data-go="weather" data-i18n="addLocation">Add location</button></div>
+            </article>
+            <article class="panel agent-panel">
+              <div class="panel-heading"><div><div class="panel-kicker" data-i18n="smartSupport">SMART SUPPORT</div><h2 data-i18n="farmAssistant">Your farm assistant</h2></div><span class="agent-spark">✦</span></div>
+              <p class="agent-copy" data-i18n="agentCopy">Choose an agent to get practical, farm-specific guidance.</p>
+              <div class="agent-shortcuts">
+                <button class="agent-shortcut" data-go="crop"><span class="shortcut-icon leaf">♧</span><span><strong data-i18n="cropMatch">Crop match</strong><small data-i18n="cropMatchDesc">Find crops suited to your field</small></span><b>→</b></button>
+                <button class="agent-shortcut" data-go="disease"><span class="shortcut-icon scan">⌕</span><span><strong data-i18n="checkLeaf">Check a leaf</strong><small data-i18n="checkLeafDesc">Review visible plant symptoms</small></span><b>→</b></button>
+                <button class="agent-shortcut" data-go="irrigation"><span class="shortcut-icon water">◉</span><span><strong data-i18n="planWatering">Plan watering</strong><small data-i18n="planWateringDesc">Use moisture and rain readings</small></span><b>→</b></button>
+              </div>
+            </article>
+            <article class="panel recommendations-panel">
+              <div class="panel-heading"><div><div class="panel-kicker" data-i18n="recentActivity">RECENT ACTIVITY</div><h2 data-i18n="latestAdvice">Latest advice</h2></div><button class="text-button" data-go="history" data-i18n="viewAll">View all ↗</button></div>
+              <div id="recent-list" class="recent-list"><div class="empty-state" data-i18n="noAdvice">Your recommendations will appear here after your first analysis.</div></div>
+            </article>
+            <article class="panel decision-panel">
+              <div class="decision-art"><span>✳</span><i>✦</i><b>♧</b></div>
+              <div class="decision-text"><div class="panel-kicker" data-i18n="agenticWorkflow">AGENTIC WORKFLOW</div><h2 data-i18n="bringInsights">Bring your insights together</h2><p data-i18n="decisionCopy">The Decision Agent can connect your crop, weather, and irrigation results into one clear action plan.</p><button class="button button-dark" id="decision-button" data-i18n="createPlan">Create a farm plan <span>→</span></button><div class="result-box compact hidden" id="decision-result"></div></div>
+            </article>
+            <article class="panel tips-panel">
+              <div class="panel-heading"><div><div class="panel-kicker" data-i18n="farmBasics">FARM BASICS</div><h2 data-i18n="farmingTips">Field notes</h2></div><span class="agent-spark">✦</span></div>
+              <div class="tip-list">
+                <div><span>01</span><p data-i18n="tipSoil">Keep a record of soil tests and compare them between seasons.</p></div>
+                <div><span>02</span><p data-i18n="tipWater">Check soil moisture before watering; avoid relying on a fixed calendar.</p></div>
+                <div><span>03</span><p data-i18n="tipExpert">Ask a local extension officer to verify unfamiliar crop symptoms.</p></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-crop">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="cropAgent">CROP RECOMMENDATION AGENT</span></div><h1 data-i18n="findBestCrop">Find the right crop for your field</h1><p class="subtitle" data-i18n="cropIntro">Share your soil and climate details for an AI-generated crop suitability guide.</p></div>
+          <div class="tool-layout">
+            <form class="panel form-panel" id="crop-form">
+              <h2 data-i18n="fieldConditions">Field conditions</h2><p class="form-hint" data-i18n="cropInputsHint">Use recent readings where possible. Recommendations are starting points, not guarantees.</p>
+              <label><span data-i18n="location">Location</span><input name="location" required maxlength="100" placeholder="e.g. Warangal, Telangana" data-farm-location></label>
+              <label><span data-i18n="soilType">Soil type</span><select name="soil_type" required><option value="" data-i18n="selectSoil">Select soil type</option><option>Loamy</option><option>Clay</option><option>Sandy</option><option>Black cotton</option><option>Red</option><option>Alluvial</option><option>Other</option></select></label>
+              <label><span data-i18n="season">Growing season</span><select name="season"><option value="">Select season</option><option>Monsoon / Kharif</option><option>Winter / Rabi</option><option>Summer</option></select></label>
+              <div class="input-grid">
+                <label><span data-i18n="soilPH">Soil pH</span><input name="soil_ph" type="number" step="0.1" min="0" max="14" placeholder="6.5" required></label>
+                <label><span data-i18n="temperature">Temperature (°C)</span><input name="temperature_c" type="number" step="0.1" min="-20" max="60" placeholder="28" required></label>
+                <label><span data-i18n="humidity">Humidity (%)</span><input name="humidity_percent" type="number" min="0" max="100" placeholder="60" required></label>
+                <label><span data-i18n="rainfall">Rainfall (mm)</span><input name="rainfall_mm" type="number" min="0" max="10000" placeholder="700" required></label>
+              </div>
+              <button class="button button-primary full-button" type="submit"><span data-i18n="getCropGuide">Get crop guide</span><span>→</span></button>
+            </form>
+            <div class="panel result-panel"><div class="panel-kicker" data-i18n="yourCropGuide">YOUR CROP GUIDE</div><div class="result-box" id="crop-result"><div class="result-placeholder"><span>♧</span><strong data-i18n="waitingCrop">Your crop suggestions will show here</strong><p data-i18n="waitingCropDesc">Complete the field details to ask the Crop Recommendation Agent.</p></div></div><div class="result-loader hidden" id="crop-loading"><span class="spinner"></span><span data-i18n="analyzingField">Analyzing your field…</span></div></div>
+          </div>
+        </section>
+
+        <section class="view" id="view-disease">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="plantHealthAgent">PLANT HEALTH AGENT</span></div><h1 data-i18n="leafCheckTitle">Take a closer look at your crop</h1><p class="subtitle" data-i18n="leafCheckIntro">Upload a clear leaf photo to check for possible visible disease signs.</p></div>
+          <div class="tool-layout">
+            <form class="panel form-panel" id="disease-form" enctype="multipart/form-data">
+              <h2 data-i18n="uploadLeaf">Upload a leaf photo</h2><p class="form-hint" data-i18n="uploadHint">Use a well-lit, in-focus image showing the affected area. JPG, PNG, or WEBP up to 8 MB.</p>
+              <label><span data-i18n="cropOptional">Crop (optional)</span><input name="crop" maxlength="80" placeholder="e.g. Tomato"></label>
+              <label class="upload-zone" for="leaf-image"><span class="upload-symbol">↑</span><strong id="file-name" data-i18n="chooseImage">Choose an image or take a photo</strong><small data-i18n="imageTypes">JPG, PNG or WEBP · max 8 MB</small><input id="leaf-image" name="image" type="file" accept="image/jpeg,image/png,image/webp" required></label>
+              <img id="image-preview" class="image-preview hidden" alt="Selected crop leaf preview">
+              <button class="button button-primary full-button" type="submit"><span data-i18n="analyzeImage">Analyze image</span><span>→</span></button>
+            </form>
+            <div class="panel result-panel"><div class="panel-kicker" data-i18n="imageReview">IMAGE REVIEW</div><div class="result-box" id="disease-result"><div class="result-placeholder"><span>⌕</span><strong data-i18n="waitingDisease">Your image review will show here</strong><p data-i18n="waitingDiseaseDesc">Disease analysis requires a configured Gemini vision API key.</p></div></div><div class="result-loader hidden" id="disease-loading"><span class="spinner"></span><span data-i18n="reviewingImage">Reviewing image…</span></div></div>
+          </div>
+          <div class="notice-card"><span>ⓘ</span><p data-i18n="diseaseDisclaimer">AI image analysis is preliminary and may be incorrect. Confirm suspected disease with a local agricultural extension officer before treatment.</p></div>
+        </section>
+
+        <section class="view" id="view-weather">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="weatherAgent">WEATHER AGENT</span></div><h1 data-i18n="weatherTitle">Weather for your farming decisions</h1><p class="subtitle" data-i18n="weatherIntro">Live conditions and a rainfall outlook to help plan the work ahead.</p></div>
+          <form class="panel weather-search" id="weather-form"><label><span data-i18n="location">Location</span><input name="location" id="weather-location" required maxlength="100" placeholder="Town, district, or city"></label><button class="button button-primary" type="submit" data-i18n="getWeather">Get local weather</button></form>
+          <div id="weather-results" class="weather-results panel"><div class="result-placeholder"><span>☀</span><strong data-i18n="weatherPrompt">Add your location to see current conditions</strong><p data-i18n="weatherSource">Live conditions from Open-Meteo</p></div></div>
+          <div class="forecast-wrap hidden" id="forecast-wrap"><div class="panel-heading forecast-heading"><div><div class="panel-kicker" data-i18n="sevenDay">7-DAY OUTLOOK</div><h2 data-i18n="forecastTitle">Plan around the week ahead</h2></div></div><div id="forecast-grid" class="forecast-grid"></div></div>
+          <div class="source-caption" data-i18n="weatherCredit">Weather data provided by Open-Meteo. Forecasts can change; verify before time-sensitive field work.</div>
+        </section>
+
+        <section class="view" id="view-fertilizer">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="nutrientAgent">NUTRIENT SUPPORT AGENT</span></div><h1 data-i18n="fertilizerTitle">Make a thoughtful nutrient plan</h1><p class="subtitle" data-i18n="fertilizerIntro">Get cautious, crop-specific educational guidance informed by the details you provide.</p></div>
+          <div class="tool-layout">
+            <form class="panel form-panel" id="fertilizer-form"><h2 data-i18n="cropAndSoil">Crop &amp; soil details</h2>
+              <label><span data-i18n="crop">Crop</span><input name="crop" required maxlength="80" placeholder="e.g. Paddy"></label>
+              <label><span data-i18n="soilType">Soil type</span><select name="soil_type" required><option value="" data-i18n="selectSoil">Select soil type</option><option>Loamy</option><option>Clay</option><option>Sandy</option><option>Black cotton</option><option>Red</option><option>Alluvial</option><option>Other</option></select></label>
+              <div class="input-grid"><label><span data-i18n="soilPHOptional">Soil pH (optional)</span><input name="soil_ph" type="number" step="0.1" min="0" max="14" placeholder="6.5"></label><label><span data-i18n="growthStage">Growth stage</span><input name="field_stage" maxlength="80" placeholder="e.g. Early vegetative"></label></div>
+              <label><span data-i18n="soilTestNotes">Soil test notes (optional)</span><textarea name="soil_test_notes" maxlength="500" rows="3" placeholder="Add nutrient results if available"></textarea></label>
+              <button class="button button-primary full-button" type="submit"><span data-i18n="getFertilizer">Get nutrient guidance</span><span>→</span></button>
+            </form>
+            <div class="panel result-panel"><div class="panel-kicker" data-i18n="nutrientGuidance">NUTRIENT GUIDANCE</div><div class="result-box" id="fertilizer-result"><div class="result-placeholder"><span>✿</span><strong data-i18n="waitingFertilizer">Your nutrient suggestions will show here</strong><p data-i18n="fertilizerWaitDesc">Share your crop and soil details to get started.</p></div></div><div class="result-loader hidden" id="fertilizer-loading"><span class="spinner"></span><span data-i18n="working">Working on your guidance…</span></div></div>
+          </div>
+          <div class="notice-card"><span>ⓘ</span><p data-i18n="fertilizerDisclaimer">Always follow product labels and local agricultural advice. Avoid applying fertilizer without a soil test or suitable local guidance.</p></div>
+        </section>
+
+        <section class="view" id="view-irrigation">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="waterAgent">WATER MANAGEMENT AGENT</span></div><h1 data-i18n="irrigationTitle">Water when your field needs it</h1><p class="subtitle" data-i18n="irrigationIntro">Use a soil moisture reading and expected rain to plan your next check.</p></div>
+          <div class="tool-layout">
+            <form class="panel form-panel" id="irrigation-form"><h2 data-i18n="fieldReadings">Field readings</h2>
+              <label><span data-i18n="moisture">Soil moisture (%)</span><input name="soil_moisture_percent" type="number" min="0" max="100" required placeholder="35"></label>
+              <label><span data-i18n="rainExpected">Forecast rainfall (mm, optional)</span><input name="forecast_rainfall_mm" type="number" min="0" max="10000" placeholder="0"></label>
+              <button class="button button-primary full-button" type="submit"><span data-i18n="planIrrigation">Check irrigation plan</span><span>→</span></button>
+            </form>
+            <div class="panel result-panel"><div class="panel-kicker" data-i18n="waterPlan">YOUR WATER PLAN</div><div class="result-box" id="irrigation-result"><div class="result-placeholder"><span>◉</span><strong data-i18n="waitingIrrigation">Your irrigation guidance will show here</strong><p data-i18n="waitingIrrigationDesc">Enter a recent soil moisture reading.</p></div></div></div>
+          </div>
+          <div class="notice-card"><span>ⓘ</span><p data-i18n="irrigationDisclaimer">This is basic guidance, not a sensor-based irrigation control system. Check crop stage, root depth, soil type, and field conditions.</p></div>
+        </section>
+
+        <section class="view" id="view-history">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="yourRecords">YOUR FARM RECORDS</span></div><h1 data-i18n="historyTitle">Your analysis history</h1><p class="subtitle" data-i18n="historyIntro">Search and filter the crop checks and advice saved to your account.</p></div>
+          <div class="panel history-panel"><div class="history-controls"><input id="history-search" type="search" placeholder="Search your history…"><select id="history-type"><option value="" data-i18n="allActivity">All activity</option><option value="crop">Crop guides</option><option value="disease">Disease scans</option><option value="weather">Weather</option><option value="fertilizer">Fertilizer</option><option value="irrigation">Irrigation</option><option value="decision">Farm plans</option></select><button class="button button-primary" id="history-refresh" data-i18n="searchHistory">Search</button></div><div id="history-list" class="history-list"><div class="empty-state" data-i18n="historyEmpty">Your saved analyses will appear here.</div></div></div>
+        </section>
+
+        <section class="view" id="view-chat">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="farmChat">FARMING Q&amp;A</span></div><h1 data-i18n="chatTitle">Ask your farming assistant</h1><p class="subtitle" data-i18n="chatIntro">Ask a question and get practical, careful educational guidance.</p></div>
+          <div class="panel chat-panel"><div class="chat-welcome"><span class="chat-mark">✳</span><div><strong data-i18n="assistantHello">Hello! What would you like to know about your farm?</strong><p data-i18n="assistantDisclaimer">Advice is informational. For urgent crop problems, contact your local agricultural officer.</p></div></div><div class="chat-messages" id="chat-messages"></div><form class="chat-form" id="chat-form"><textarea name="message" rows="2" maxlength="1500" required placeholder="Ask about soil, crops, weather, or farm practices…"></textarea><button class="button button-primary" aria-label="Send message" type="submit">↑</button></form><p class="chat-history-note" data-i18n="chatHistorySaved">Your recent questions and answers are saved to your private account.</p></div>
+        </section>
+
+        <section class="view" id="view-feedback">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span data-i18n="yourVoice">YOUR VOICE MATTERS</span></div><h1 data-i18n="feedbackTitle">Help us grow better</h1><p class="subtitle" data-i18n="feedbackIntro">Tell us how AgroSmart AI is working for you.</p></div>
+          <form class="panel feedback-panel" id="feedback-form"><label><span data-i18n="rating">Your rating</span><select name="rating" required><option value="">Choose a rating</option><option value="5">★★★★★ — Excellent</option><option value="4">★★★★ — Good</option><option value="3">★★★ — Okay</option><option value="2">★★ — Needs improvement</option><option value="1">★ — Poor</option></select></label><label><span data-i18n="feedbackMessage">Your feedback</span><textarea name="message" rows="5" maxlength="1000" placeholder="What worked well? What could be better?"></textarea></label><button class="button button-primary" type="submit" data-i18n="sendFeedback">Send feedback</button></form>
+        </section>
+        <section class="view" id="view-about">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span>OUR PURPOSE</span></div><h1 data-i18n="aboutTitle">Farming decisions, with a little more clarity.</h1><p class="subtitle" data-i18n="aboutIntro">AgroSmart AI brings practical digital tools together for farmers and farming communities.</p></div>
+          <div class="about-hero panel"><div class="about-art"><span>✳</span><i>♧</i><b>☀</b></div><div><div class="panel-kicker">AGROSMART AI</div><h2 data-i18n="aboutMission">A helpful companion for every growing season</h2><p data-i18n="aboutCopy">Our goal is to make useful agricultural information easier to explore. Crop, weather, and plant-health tools help farmers organize questions and prepare for conversations with local experts.</p><button class="button button-primary" data-go="crop" data-i18n="exploreTools">Explore farm tools <span>→</span></button></div></div>
+          <div class="about-values"><article class="panel"><span class="shortcut-icon leaf">♧</span><h2 data-i18n="aboutPractical">Practical by design</h2><p data-i18n="aboutPracticalCopy">Clear inputs, readable guidance, and transparent limitations.</p></article><article class="panel"><span class="shortcut-icon water">◉</span><h2 data-i18n="aboutCareful">Careful with advice</h2><p data-i18n="aboutCarefulCopy">AI output is a starting point, never a substitute for local expertise.</p></article><article class="panel"><span class="shortcut-icon scan">✧</span><h2 data-i18n="aboutPrivate">Your account is private</h2><p data-i18n="aboutPrivateCopy">Your farm records are tied to your account and protected API routes.</p></article></div>
+        </section>
+        <section class="view" id="view-contact">
+          <div class="view-heading"><div class="eyebrow"><span class="live-dot"></span><span>WE'D LOVE TO HEAR FROM YOU</span></div><h1 data-i18n="contactTitle">Talk to the AgroSmart team</h1><p class="subtitle" data-i18n="contactIntro">Share a question, report an issue, or tell us how the tools can be more useful.</p></div>
+          <form class="panel feedback-panel" id="contact-form"><label><span data-i18n="contactSubject">Subject</span><input name="subject" required maxlength="120" placeholder="How can we help?"></label><label><span data-i18n="contactMessage">Message</span><textarea name="message" rows="5" required minlength="5" maxlength="2000" placeholder="Write your message…"></textarea></label><button class="button button-primary" type="submit" data-i18n="sendMessage">Send message</button><div id="contact-error" class="auth-error hidden" role="alert"></div></form>
+        </section>
+      </div>
+      <footer class="main-footer"><span data-i18n="footerNote">Thoughtful farming starts with good information.</span><span class="footer-links"><button data-go="about" data-i18n="about">About</button><button data-go="contact" data-i18n="contact">Contact</button><span>AgroSmart AI <span class="footer-leaf">✳</span></span></span></footer>
+    </main>
+  </div>
+
+  <div class="auth-overlay" id="auth-overlay">
+    <div class="auth-card">
+      <a class="brand auth-brand" href="#"><span class="brand-mark">✳</span><span class="brand-name">AgroSmart<span>AI</span></span></a>
+      <div class="auth-intro"><div class="eyebrow"><span class="live-dot"></span>YOUR INTELLIGENT FARMING COMPANION</div><h1 id="auth-title">Welcome to your farm desk</h1><p id="auth-description">Sign in to see your farm insights and personalized tools.</p></div>
+      <form id="auth-form">
+        <label id="auth-name-wrap" class="hidden"><span>Your name</span><input name="name" maxlength="80" autocomplete="name"></label>
+        <label><span>Email address</span><input name="email" type="email" autocomplete="email" required></label>
+        <label><span>Password</span><input name="password" type="password" minlength="8" maxlength="128" autocomplete="current-password" required></label>
+        <label id="auth-location-wrap" class="hidden"><span>Farm location (optional)</span><input name="location" maxlength="100" placeholder="Town or district"></label>
+        <button class="button button-primary full-button" id="auth-submit" type="submit">Sign in <span>→</span></button>
+      </form>
+      <p class="auth-switch"><span id="auth-switch-text">New to AgroSmart?</span> <button id="auth-switch" type="button">Create an account</button></p>
+      <div class="auth-error hidden" id="auth-error" role="alert"></div>
+      <p class="auth-privacy">Your farm data is private to your account.</p>
+    </div>
+    <div class="auth-visual"><div class="auth-orbit orbit-one"></div><div class="auth-orbit orbit-two"></div><div class="auth-visual-copy"><span>✳</span><h2>Grow with<br>good insight.</h2><p>Clearer decisions, one season at a time.</p></div><div class="auth-visual-leaves">♧</div></div>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/script.js" defer></script>
+</body>
+</html>
