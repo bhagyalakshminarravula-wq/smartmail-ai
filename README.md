@@ -177,6 +177,25 @@ The repository includes [`render.yaml`](./render.yaml) for a Render Python Web S
 
 Uploaded images use the service filesystem and are not persistent across redeploys or restarts. Use Render disks or object storage before production use.
 
+## Vercel deployment
+
+The repository includes [`api/index.py`](./api/index.py) and [`vercel.json`](./vercel.json) for a Vercel Python serverless deployment.
+
+1. Push this project to GitHub.
+2. In Vercel, select **Add New > Project** and import the repository.
+3. Keep the framework preset on **Other**. Vercel will use `vercel.json` and install `requirements.txt`.
+4. Add these environment variables:
+   - `MONGODB_URI`
+   - `MONGODB_DATABASE=agrosmart`
+   - `FLASK_SECRET_KEY`
+   - `JWT_SECRET_KEY`
+   - `GEMINI_API_KEY` (optional)
+   - `GEMINI_MODEL=gemini-2.0-flash`
+   - `MAX_UPLOAD_MB=8`
+5. Deploy and open `/api/health`.
+
+Vercel serverless functions use read-only application files and ephemeral `/tmp` storage. Upload history and disease reports are not durable across invocations or deployments. Use MongoDB for records and object storage for uploaded images in production.
+
 ## AWS deployment notes
 
 - Deploy behind HTTPS using an AWS application host (for example, Elastic Beanstalk or ECS) and a managed MongoDB Atlas cluster.
