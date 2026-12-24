@@ -6,3 +6,4 @@ uploads/*
 !uploads/.gitkeep
 *.joblib
 .pytest_cache/
+.vercel
